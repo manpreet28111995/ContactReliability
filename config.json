@@ -1,0 +1,44 @@
+{
+ "data": [
+  "data/satnogs_10sats_2026-11-01_04.jsonl.gz"
+ ],
+ "label": "status",
+ "train_end_h": 48.0,
+ "cal_end_h": 72.0,
+ "test_end_h": 96.0,
+ "max_deadline_h": 8.0,
+ "lag_h": 6.0,
+ "block_h": 3.0,
+ "bundle_every_h": 1.0,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "epsilons": [
+  0.01,
+  0.05,
+  0.1,
+  0.2
+ ],
+ "deadlines_h": [
+  0.5,
+  1.0,
+  2.0,
+  4.0,
+  8.0
+ ],
+ "n_boot": 2000,
+ "block_grid_h": [
+  1.0,
+  6.0,
+  12.0
+ ],
+ "lag_grid_h": [
+  0.0,
+  24.0
+ ],
+ "out": "results"
+}

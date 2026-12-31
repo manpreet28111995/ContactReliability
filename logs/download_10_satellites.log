@@ -1,0 +1,6 @@
+2026-12-29T17:06:06+00:00 batch pages=0 rows=0 total_rows=0 windows_left=20 retry_after_s=110
+2026-12-29T17:09:01+00:00 batch pages=60 rows=1495 total_rows=1495 windows_left=19 retry_after_s=3571
+2026-12-29T18:10:14+00:00 batch pages=60 rows=1408 total_rows=2903 windows_left=120 retry_after_s=3555
+2026-12-29T19:14:14+00:00 batch pages=60 rows=1458 total_rows=4361 windows_left=115 retry_after_s=3566
+2026-12-29T20:18:01+00:00 batch pages=56 rows=1346 total_rows=5707 windows_left=110 retry_after_s=1120
+2026-12-30T17:37:11+00:00 batch pages=59 rows=1381 total_rows=7088 windows_left=100 retry_after_s=1165

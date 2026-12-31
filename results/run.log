@@ -1,0 +1,18 @@
+[    4.6s] tuned {'learning_rate': 0.03, 'max_leaf_nodes': 31, 'min_samples_leaf': 50, 'max_iter': 200}
+[    8.9s] data {'rows': 8795, 'labelled': 3690, 'train': 1972, 'cal': 879, 'test': 831, 'stations': 373, 'p0': 0.5836713995943205, 'test_rate': 0.5752105896510229, 'status': {'unknown': 5105, 'good': 2115, 'failed': 1089, 'bad': 486}}
+[    8.9s] seed 0: sigma 0.325, bundles 15176
+[   13.6s] seed 1: sigma 0.152, bundles 15176
+[   18.4s] seed 2: sigma 0.000, bundles 15176
+[   23.0s] seed 3: sigma 0.000, bundles 15176
+[   27.6s] seed 4: sigma 0.146, bundles 15176
+[   28.7s] main experiment done
+[   39.1s] ablation 'base' done
+[   48.2s] ablation 'no history' done
+[   57.5s] ablation 'block 1.0 h' done
+[   68.2s] ablation 'block 6.0 h' done
+[   77.1s] ablation 'block 12.0 h' done
+[   87.6s] ablation 'lag 0.0 h' done
+[   96.8s] ablation 'lag 24.0 h' done
+[  104.0s] ablation 'waterfall label' done
+[  113.0s] held-out stations done
+[  114.1s] runtime done

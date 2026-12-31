@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article."
+title: "Calibrated Contact Reliability for Deadline-Aware Delay-Tolerant Downlink Using Measured Satellite Passes"
+type: software
+license: MIT
+authors:
+  - family-names: Kaushik
+    given-names: Keshav
+    orcid: "https://orcid.org/0000-0003-3777-765X"
+    affiliation: "Sharda School of Computing Science and Engineering, Sharda University, Greater Noida, India"
+  - family-names: Rajput
+    given-names: Gaurav Kumar
+    orcid: "https://orcid.org/0000-0002-8817-4325"
+    affiliation: "Teerthanker Mahaveer University, Moradabad, Uttar Pradesh, India"
+  - family-names: Gupta
+    given-names: Sheifali
+    orcid: "https://orcid.org/0000-0001-5692-418X"
+    affiliation: "Chitkara University, Rajpura 140401, Punjab, India"
+  - family-names: Alkhayyat
+    given-names: Ahmad
+    orcid: "https://orcid.org/0000-0002-0962-3453"
+    affiliation: "The Islamic University, Najaf, Iraq"
+  - family-names: Agarwal
+    given-names: Pankaj
+    orcid: "https://orcid.org/0000-0002-1027-2419"
+    affiliation: "K. R. Mangalam University, Gurugram, Haryana, India"
+  - family-names: Singh
+    given-names: Manpreet
+    orcid: "https://orcid.org/0000-0003-2368-2377"
+    affiliation: "Boston University, Boston, USA"
+  - family-names: Joshi
+    given-names: Rahul
+    orcid: "https://orcid.org/0000-0002-5871-890X"
+    affiliation: "Symbiosis International (Deemed University), Pune, Maharashtra, India"
