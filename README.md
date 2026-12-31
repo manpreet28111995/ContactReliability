@@ -5,20 +5,6 @@ Code, data and results for the article:
 > K. Kaushik, G. K. Rajput, S. Gupta, A. Alkhayyat, P. Agarwal, M. Singh, and R. Joshi,
 > "Testing Contact-Reliability Promises for Delay-Tolerant Satellite Downlink with Recorded Passes."
 
-## Authors
-
-| Author | Affiliation | ORCID | Email |
-|---|---|---|---|
-| Keshav Kaushik | Sharda School of Computing Science and Engineering, Sharda University, Greater Noida, India | [0000-0003-3777-765X](https://orcid.org/0000-0003-3777-765X) | <officialkeshavkaushik@gmail.com> |
-| Gaurav Kumar Rajput | Teerthanker Mahaveer University, Moradabad, Uttar Pradesh, India | [0000-0002-8817-4325](https://orcid.org/0000-0002-8817-4325) | <gauravr.computers@tmu.ac.in> |
-| Sheifali Gupta | Chitkara University, Rajpura 140401, Punjab, India | [0000-0001-5692-418X](https://orcid.org/0000-0001-5692-418X) | <sheifali.gupta@chitkara.edu.in> |
-| Ahmad Alkhayyat | The Islamic University, Najaf, Iraq | [0000-0002-0962-3453](https://orcid.org/0000-0002-0962-3453) | <ahmedalkhayyat85@gmail.com> |
-| Pankaj Agarwal | K. R. Mangalam University, Gurugram, Haryana, India | [0000-0002-1027-2419](https://orcid.org/0000-0002-1027-2419) | <dean.soet@krmangalam.edu.in> |
-| Manpreet Singh | Boston University, Boston, USA | [0000-0003-2368-2377](https://orcid.org/0000-0003-2368-2377) | <manni@bu.edu> |
-| Rahul Joshi | Symbiosis International (Deemed University), Pune, Maharashtra, India | [0000-0002-5871-890X](https://orcid.org/0000-0002-5871-890X) | <rahulj@sitpune.edu.in> |
-
-Corresponding author: Rahul Joshi (<rahulj@sitpune.edu.in>).
-
 The code estimates the success probability of satellite passes from recorded observations of the
 [SatNOGS Network](https://network.satnogs.org/), selects passes before a delivery deadline, and replays the
 selections against the recorded outcomes of a held-out day.
